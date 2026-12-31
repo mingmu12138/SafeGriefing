@@ -1,0 +1,7 @@
+{
+	"gamerule.safegriefing.endermen_move_blocks": "Prevent Endermen moving blocks",
+	"gamerule.safegriefing.creeper_explosions": "Prevent Creeper explosions breaking blocks",
+	"gamerule.safegriefing.wither_explosions": "Prevent Wither explosions breaking blocks",
+	"gamerule.safegriefing.wither_destroys_blocks_when_hurt": "Prevent Wither breaking blocks when hurt",
+	"gamerule.safegriefing.fireball_explosions": "Prevent mob fireball explosions breaking blocks"
+}
