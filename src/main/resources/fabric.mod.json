@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "safegriefing",
+	"version": "${version}",
+	"name": "SafeGriefing 防破坏保护",
+	"description": "独立开关控制末影人搬运方块、苦力怕爆炸、凋零爆炸、凋零受伤破坏与生物火球爆炸，只阻止方块被破坏，不关闭 mobGriefing，不影响羊吃草、村民耕作等其它生物行为。",
+	"authors": [
+		"SafeGriefing"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"cn.safegriefing.SafeGriefing"
+		]
+	},
+	"mixins": [
+		"safegriefing.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
