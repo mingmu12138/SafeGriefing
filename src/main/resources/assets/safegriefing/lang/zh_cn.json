@@ -1,0 +1,7 @@
+{
+	"gamerule.safegriefing.endermen_move_blocks": "阻止末影人搬运方块",
+	"gamerule.safegriefing.creeper_explosions": "阻止苦力怕爆炸破坏方块",
+	"gamerule.safegriefing.wither_explosions": "阻止凋零爆炸破坏方块",
+	"gamerule.safegriefing.wither_destroys_blocks_when_hurt": "阻止凋零受伤破坏方块",
+	"gamerule.safegriefing.fireball_explosions": "阻止生物火球爆炸破坏方块"
+}
